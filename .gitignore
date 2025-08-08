@@ -1,0 +1,9 @@
+# .gitignore
+*.pyc
+__pycache__/
+*.log
+*.zip
+*.pcap
+*.swp
+*.tmp
+.env
